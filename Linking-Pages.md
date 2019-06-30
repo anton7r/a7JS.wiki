@@ -1,0 +1,1 @@
+to keep the application in a single page add `[data-a7link]` data-attribute to links that are part of your app!
