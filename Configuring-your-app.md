@@ -44,4 +44,4 @@ you can get and set the module by using a7.module("modulename").get() or a7.modu
 
 # Now you're set!
 When you want to ship the site go look at 
-[Transforming the project to production]()
+[Transforming the project to production](https://github.com/anton7r/a7JS/wiki/To-production)
