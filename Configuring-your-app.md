@@ -40,4 +40,4 @@ you can add a data-a7-render-module="modulename" data attribute to the element t
 
 Or
 
-you can get and set the module by using a7.module("modulename").get() or a7.module("modulename").set("<h1>New Content</h1>")
+you can get and set the module by using a7.module("modulename").get() or a7.module("modulename").set("New Content")
