@@ -29,5 +29,6 @@ app.pages = {
         )
     }
 }
-
+//a7.init() will initialize a7JS. Without it most of the features of a7 wont work.
+a7.init()
 ```
