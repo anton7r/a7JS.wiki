@@ -40,7 +40,7 @@ So write your logic inside that function
 
 The css `componentName.css` file stores the component specific styles.
 
-The styles defined in the css file are scoped to the component.
+The styles defined in the css file are not scoped to the component.
 
 ## HTML and Template
 
